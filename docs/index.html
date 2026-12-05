@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Task Board · 本机 AI 工作任务看板</title>
-<meta name="description" content="Manage tasks across multiple coding agents (Claude Code, Codex, Gemini CLI, pi, OpenCode) from one local card wall. Windows only, runs on 127.0.0.1, no cloud.">
-<meta property="og:title" content="AI Task Board · 本机 AI 工作任务看板">
-<meta property="og:description" content="One card wall for tasks across Claude Code, Codex, Gemini CLI, pi, OpenCode. Local only.">
+<title>CrewBoard · one board for all your AI agents</title>
+<meta name="description" content="A local task board for people running several AI coding agents at once: Claude Code, Codex, Gemini CLI, pi, OpenCode. One card wall, switch agents without losing progress. Windows, 127.0.0.1 only.">
+<meta property="og:title" content="CrewBoard · one board for all your AI agents">
+<meta property="og:description" content="One card wall for tasks across Claude Code, Codex, Gemini CLI, pi, OpenCode. Local only, no cloud.">
 <meta property="og:image" content="screenshot.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗂</text></svg>">
 <style>
@@ -39,8 +39,8 @@ a{color:var(--blue)}
 </head>
 <body>
 <div class="wrap">
-  <h1>AI Task Board</h1>
-  <p class="sub">本机 AI 工作任务看板 —— 你同时开着 Claude Code、Codex、Gemini、pi 干活，任务散在五六个窗口里？把它们收成一张卡片墙。</p>
+  <h1>CrewBoard</h1>
+  <p class="sub">You run Claude Code, Codex, Gemini and pi side by side. Three days later you cannot remember which task is where. CrewBoard puts every task on one card wall.</p>
 
   <div class="badges">
     <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-0078d4" alt="platform">
@@ -50,46 +50,46 @@ a{color:var(--blue)}
   </div>
 
   <div class="cta">
-    <a class="btn primary" href="https://github.com/AiHarryone/ai-taskboard">在 GitHub 查看源码</a>
-    <a class="btn ghost" href="#start">30 秒装好</a>
+    <a class="btn primary" href="https://github.com/AiHarryone/crewboard">View on GitHub</a>
+    <a class="btn ghost" href="#start">Install in 30s</a>
   </div>
 
-  <img class="shot" src="screenshot.png" alt="任务看板截图">
+  <img class="shot" src="screenshot.png" alt="CrewBoard screenshot">
 
-  <h2>它解决什么问题</h2>
+  <h2>Why people use it</h2>
   <table>
-    <tr><th>任务做到哪了？</th><td>卡片上写着「进度 / 今天做了什么 / 下一步」，不用翻聊天记录。</td></tr>
-    <tr><th>这活是在哪个 agent 上做的？</th><td>每张卡都标着「在 Claude Code 上做」，点「打开对话」直接开那个窗口。</td></tr>
-    <tr><th>想换个 agent 接着做？</th><td>换人时自动生成交接单，新 agent 读一遍就知道干到哪，进度不丢。</td></tr>
-    <tr><th>后台还在跑什么？</th><td>定时任务、每天更新、卡住等外部的活，都在各自分组里晾着。</td></tr>
+    <tr><th>Where did I stop?</th><td>Each card carries progress / today / next, so you never scroll back through chats.</td></tr>
+    <tr><th>Which agent is on it?</th><td>Every card names its owner agent; Open jumps into that window.</td></tr>
+    <tr><th>Switch agent mid-task?</th><td>A handoff note is written automatically; the next agent reads it and continues.</td></tr>
+    <tr><th>What is running?</th><td>Scheduled jobs, daily updates and blocked work sit in their own groups.</td></tr>
   </table>
 
-  <h2>能做什么</h2>
+  <h2>Features</h2>
   <div class="grid">
-    <div class="cell"><b>🗂 卡片墙</b><span>按状态分组，一眼看清全部任务</span></div>
-    <div class="cell"><b>🎯 绑定 agent</b><span>一键打开对应窗口，不用手动找</span></div>
-    <div class="cell"><b>⭐ 星标置顶</b><span>关键任务排第一，且禁止误删</span></div>
-    <div class="cell"><b>🏷 归类</b><span>手动选类别、就地新建、按内容自动判断</span></div>
-    <div class="cell"><b>🔍 自动发现</b><span>启动时扫一遍本机装了什么 agent</span></div>
-    <div class="cell"><b>🔒 纯本地</b><span>只监听 127.0.0.1，没有云</span></div>
+    <div class="cell"><b>🗂 Card wall</b><span>Grouped by status, all tasks at a glance</span></div>
+    <div class="cell"><b>🎯 Agent per task</b><span>Open the right window in one click</span></div>
+    <div class="cell"><b>⭐ Star & pin</b><span>Pinned first, protected from deletion</span></div>
+    <div class="cell"><b>🏷 Categories</b><span>Move, create on the spot, or auto-classify</span></div>
+    <div class="cell"><b>🔍 Auto-discovery</b><span>Rescans your machine on every launch</span></div>
+    <div class="cell"><b>🔒 Local only</b><span>127.0.0.1, no cloud, no telemetry</span></div>
   </div>
 
-  <h2 id="start">30 秒装好</h2>
-  <pre>git clone https://github.com/AiHarryone/ai-taskboard
-cd ai-taskboard
-双击 dash-open.cmd</pre>
-  <p class="sub" style="margin-top:14px">需要 Windows 10/11 + Python 3.10+（用 <code>py</code> 启动器）。浏览器会自动打开 <code>http://127.0.0.1:8765/</code>。</p>
+  <h2 id="start">Install in 30s</h2>
+  <pre>git clone https://github.com/AiHarryone/crewboard
+cd crewboard
+double-click dash-open.cmd</pre>
+  <p class="sub" style="margin-top:14px">Windows 10/11 + Python 3.10+ (the <code>py</code> launcher). The browser opens <code>http://127.0.0.1:8765/</code> automatically.</p>
 
-  <h2>支持的 agent</h2>
-  <p><b>能直接进对话：</b>pi · Claude Code · Codex · Gemini CLI · Qwen Code · OpenCode · Aider · DeepSeek Harness</p>
-  <p><b>只能打开应用（GUI）：</b>豆包工作 · WorkBuddy · Trae CN · TRAE SOLO，以及你在配置里加的任何 exe</p>
+  <h2>Supported agents</h2>
+  <p><b>Opens a chat directly:</b>pi · Claude Code · Codex · Gemini CLI · Qwen Code · OpenCode · Aider · DeepSeek Harness</p>
+  <p><b>GUI apps (brief goes to your clipboard):</b>Doubao Work · WorkBuddy · Trae CN · TRAE SOLO，and any exe you add to the config</p>
 
-  <img class="shot" src="screenshot-agents.png" alt="换 AGENT 对话框" style="margin-top:22px">
+  <img class="shot" src="screenshot-agents.png" alt="Switch agent dialog" style="margin-top:22px">
 
   <footer>
     MIT License ·
-    <a href="https://github.com/AiHarryone/ai-taskboard">GitHub</a> ·
-    <a href="https://github.com/AiHarryone/ai-taskboard/releases">发布记录</a>
+    <a href="https://github.com/AiHarryone/crewboard">GitHub</a> ·
+    <a href="https://github.com/AiHarryone/crewboard/releases">Releases</a>
   </footer>
 </div>
 </body>
