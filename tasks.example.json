@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-05 17:40",
+  "categories": [],
+  "tasks": [
+    {
+      "id": "novel",
+      "title": "Daily novel chapter",
+      "platform": "Writing platform",
+      "status": "每天更新中",
+      "progress": "17 chapters / 35k words shipped",
+      "today": "Chapter 17 published",
+      "next": "Publish chapter 18 tomorrow",
+      "deadline": "2026-12-07",
+      "files": "",
+      "log": "",
+      "agent": "pi",
+      "star": true
+    },
+    {
+      "id": "bounty",
+      "title": "Coding bounty submission",
+      "platform": "Bounty platform",
+      "status": "定时执行中",
+      "progress": "Local score 667,388 vs baseline 585,405",
+      "today": "Code and submission bundle ready",
+      "next": "Scheduled job submits at 08:03",
+      "deadline": "2026-12-08",
+      "files": "",
+      "log": "",
+      "agent": "claude",
+      "star": false
+    },
+    {
+      "id": "site",
+      "title": "Website redesign",
+      "platform": "Own site",
+      "status": "进行中",
+      "progress": "2 of 3 home-page sections done",
+      "today": "Fixed the mobile breakpoints",
+      "next": "Write copy for section 3",
+      "deadline": "",
+      "files": "",
+      "log": "",
+      "agent": "codex",
+      "star": false
+    },
+    {
+      "id": "review",
+      "title": "App store review",
+      "platform": "App store",
+      "status": "等待外部",
+      "progress": "Submitted Nov 28, 5 business days quoted",
+      "today": "No movement, still in review",
+      "next": "Check the console again Dec 5",
+      "deadline": "",
+      "files": "",
+      "log": "",
+      "agent": "gemini",
+      "star": false
+    }
+  ],
+  "archived": []
+}
