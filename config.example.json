@@ -1,0 +1,10 @@
+{
+  "data_dir": "~/.taskboard/data",
+  "tmp_dir": "~/.taskboard/tmp",
+  "port": 8765,
+  "dsh_bin": "~/.dsh/app/node_modules/@deepseek-ai/dsh/lib/bin.js",
+  "apps": {
+    "doubao": { "label": "豆包工作", "exe": "C:/Users/<you>/AppData/Local/DoubaoWork/Application/DoubaoWork.exe" },
+    "workbuddy": { "label": "WorkBuddy", "exe": "C:/Users/<you>/AppData/Local/Programs/WorkBuddy/WorkBuddy.exe" }
+  }
+}
