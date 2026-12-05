@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Task Board · 本机 AI 工作任务看板</title>
+<meta name="description" content="Manage tasks across multiple coding agents (Claude Code, Codex, Gemini CLI, pi, OpenCode) from one local card wall. Windows only, runs on 127.0.0.1, no cloud.">
+<meta property="og:title" content="AI Task Board · 本机 AI 工作任务看板">
+<meta property="og:description" content="One card wall for tasks across Claude Code, Codex, Gemini CLI, pi, OpenCode. Local only.">
+<meta property="og:image" content="screenshot.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗂</text></svg>">
+<style>
+:root{--fg:#1f2328;--dim:#59636e;--line:#d1d9e0;--blue:#0969da;--bg:#f6f7f9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:56px 24px 80px}
+h1{font-size:34px;margin:0 0 6px;letter-spacing:-.5px}
+.sub{color:var(--dim);font-size:17px;margin:0 0 28px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.badges img{height:22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 40px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.ghost{border:1px solid var(--line);color:var(--fg);background:#fff}
+.shot{width:100%;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px rgba(20,30,50,.09);display:block}
+h2{font-size:20px;margin:52px 0 16px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600;width:180px}
+code,pre{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-size:14px}
+pre{background:#0f1216;color:#e6edf3;padding:16px 18px;border-radius:10px;overflow-x:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:18px}
+.cell{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px}
+.cell b{display:block;margin-bottom:6px}
+.cell span{color:var(--dim);font-size:14px}
+footer{margin-top:64px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+a{color:var(--blue)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>AI Task Board</h1>
+  <p class="sub">本机 AI 工作任务看板 —— 你同时开着 Claude Code、Codex、Gemini、pi 干活，任务散在五六个窗口里？把它们收成一张卡片墙。</p>
+
+  <div class="badges">
+    <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-0078d4" alt="platform">
+    <img src="https://img.shields.io/badge/python-3.10%2B-3776ab" alt="python">
+    <img src="https://img.shields.io/badge/license-MIT-green" alt="license">
+    <img src="https://img.shields.io/badge/runs%20on-127.0.0.1-blueviolet" alt="local only">
+  </div>
+
+  <div class="cta">
+    <a class="btn primary" href="https://github.com/AiHarryone/ai-taskboard">在 GitHub 查看源码</a>
+    <a class="btn ghost" href="#start">30 秒装好</a>
+  </div>
+
+  <img class="shot" src="screenshot.png" alt="任务看板截图">
+
+  <h2>它解决什么问题</h2>
+  <table>
+    <tr><th>任务做到哪了？</th><td>卡片上写着「进度 / 今天做了什么 / 下一步」，不用翻聊天记录。</td></tr>
+    <tr><th>这活是在哪个 agent 上做的？</th><td>每张卡都标着「在 Claude Code 上做」，点「打开对话」直接开那个窗口。</td></tr>
+    <tr><th>想换个 agent 接着做？</th><td>换人时自动生成交接单，新 agent 读一遍就知道干到哪，进度不丢。</td></tr>
+    <tr><th>后台还在跑什么？</th><td>定时任务、每天更新、卡住等外部的活，都在各自分组里晾着。</td></tr>
+  </table>
+
+  <h2>能做什么</h2>
+  <div class="grid">
+    <div class="cell"><b>🗂 卡片墙</b><span>按状态分组，一眼看清全部任务</span></div>
+    <div class="cell"><b>🎯 绑定 agent</b><span>一键打开对应窗口，不用手动找</span></div>
+    <div class="cell"><b>⭐ 星标置顶</b><span>关键任务排第一，且禁止误删</span></div>
+    <div class="cell"><b>🏷 归类</b><span>手动选类别、就地新建、按内容自动判断</span></div>
+    <div class="cell"><b>🔍 自动发现</b><span>启动时扫一遍本机装了什么 agent</span></div>
+    <div class="cell"><b>🔒 纯本地</b><span>只监听 127.0.0.1，没有云</span></div>
+  </div>
+
+  <h2 id="start">30 秒装好</h2>
+  <pre>git clone https://github.com/AiHarryone/ai-taskboard
+cd ai-taskboard
+双击 dash-open.cmd</pre>
+  <p class="sub" style="margin-top:14px">需要 Windows 10/11 + Python 3.10+（用 <code>py</code> 启动器）。浏览器会自动打开 <code>http://127.0.0.1:8765/</code>。</p>
+
+  <h2>支持的 agent</h2>
+  <p><b>能直接进对话：</b>pi · Claude Code · Codex · Gemini CLI · Qwen Code · OpenCode · Aider · DeepSeek Harness</p>
+  <p><b>只能打开应用（GUI）：</b>豆包工作 · WorkBuddy · Trae CN · TRAE SOLO，以及你在配置里加的任何 exe</p>
+
+  <img class="shot" src="screenshot-agents.png" alt="换 AGENT 对话框" style="margin-top:22px">
+
+  <footer>
+    MIT License ·
+    <a href="https://github.com/AiHarryone/ai-taskboard">GitHub</a> ·
+    <a href="https://github.com/AiHarryone/ai-taskboard/releases">发布记录</a>
+  </footer>
+</div>
+</body>
+</html>
